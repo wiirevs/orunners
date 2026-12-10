@@ -25,7 +25,7 @@ The game checks its files when it starts and lists any that are missing or wrong
 
 ## Controls
 
-Hold the Wii Remote sideways and tilt it to steer (or use the D-pad): 2 accelerates, 1 brakes, A and B shift up and down, + starts and - adds a coin. A Classic Controller steers with the stick or the D-pad: A accelerates and B brakes, R and L accelerate and brake by how far they're pressed and shift up and down when pressed all the way, X is the DJ button and ZL and ZR step through the music. A GameCube controller steers with the stick or the D-pad: A or R accelerates, B or L brakes (the triggers are analog), X and Y shift, Z is the DJ button and Start starts. HOME (Z+Start on the GameCube controller) opens the menu: free play, difficulty, the cabinet's settings, controls, sound, video (480 lines or 240p) and scanlines.
+Hold the Wii Remote sideways and tilt it to steer (or use the D-pad): 2 accelerates, 1 brakes, A and B shift up and down, + starts and - adds a coin. A Classic Controller steers with the stick or the D-pad: A accelerates and B brakes, R and L accelerate and brake by how far they're pressed and shift up and down when pressed all the way, X is the DJ button and ZL and ZR step through the music. A GameCube controller steers with the stick or the D-pad: A or R accelerates, B or L brakes (the triggers are analog), X and Y shift, D-pad up is the DJ button and Start starts. HOME (Z on the GameCube controller) opens the menu: free play, difficulty, the cabinet's settings, controls, sound, video (the console's own mode or 240p) and scanlines.
 
 You play on player 1's screen of the twin cabinet.
 
